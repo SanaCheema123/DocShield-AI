@@ -1,0 +1,39 @@
+.card{
+
+background:#2F2F2F;
+
+color:white;
+
+padding:30px;
+
+border-radius:22px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+height:100%;
+
+}
+
+.card h1{
+
+margin:20px 0;
+
+font-size:38px;
+
+}
+
+.card p{
+
+text-align:center;
+
+line-height:1.8;
+
+opacity:.85;
+
+}

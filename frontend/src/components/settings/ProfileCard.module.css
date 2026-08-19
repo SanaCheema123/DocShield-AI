@@ -1,0 +1,33 @@
+.card{
+background:white;
+padding:24px;
+border-radius:22px;
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.grid{
+margin-top:20px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+label{
+display:block;
+margin-bottom:8px;
+font-size:14px;
+color:#666;
+}
+
+input{
+width:100%;
+padding:14px;
+border:1px solid #E5E5E5;
+border-radius:14px;
+font-size:15px;
+outline:none;
+}
+
+input:focus{
+border-color:#2F2F2F;
+}

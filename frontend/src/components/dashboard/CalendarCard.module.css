@@ -1,0 +1,96 @@
+.card{
+
+background:white;
+
+padding:24px;
+
+border-radius:22px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+transition:
+transform .25s ease,
+box-shadow .25s ease;
+
+}
+
+.card h3{
+
+font-size:20px;
+
+margin-bottom:20px;
+
+color:#2F2F2F;
+
+}
+
+.days{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:12px;
+
+}
+
+.day{
+
+padding:16px;
+
+background:#F7F7F7;
+
+border-radius:16px;
+
+text-align:center;
+
+transition:.3s;
+
+cursor:pointer;
+
+}
+
+.day:hover{
+
+transform:translateY(-4px);
+
+}
+
+.day span{
+
+display:block;
+
+font-size:12px;
+
+color:#8E8E8E;
+
+margin-bottom:8px;
+
+}
+
+.day strong{
+
+font-size:20px;
+
+}
+
+.active{
+
+background:#2F2F2F;
+
+color:white;
+
+}
+
+.active span{
+
+color:white;
+
+}
+.card:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 16px 35px rgba(0,0,0,.08);
+
+}

@@ -1,0 +1,21 @@
+.card{
+
+margin-top:25px;
+
+background:white;
+
+padding:25px;
+
+border-radius:22px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.card p{
+
+margin-top:14px;
+
+color:#555;
+
+}

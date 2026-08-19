@@ -1,0 +1,45 @@
+.uploadBox{
+
+height:300px;
+
+border:3px dashed #D8D8D8;
+
+border-radius:24px;
+
+background:white;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+gap:15px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.uploadBox:hover{
+
+border-color:#2F2F2F;
+
+transform:translateY(-3px);
+
+}
+
+.uploadBox h2{
+
+font-size:24px;
+
+}
+
+.uploadBox p{
+
+color:#8E8E8E;
+
+}

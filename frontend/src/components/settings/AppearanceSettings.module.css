@@ -1,0 +1,27 @@
+.card{
+
+background:white;
+
+padding:24px;
+
+border-radius:22px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+select{
+
+margin-top:20px;
+
+width:100%;
+
+padding:14px;
+
+border-radius:14px;
+
+border:1px solid #E5E5E5;
+
+font-size:15px;
+
+}

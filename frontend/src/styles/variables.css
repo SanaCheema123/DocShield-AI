@@ -1,0 +1,21 @@
+:root{
+
+--background:#F7F7F7;
+
+--card:#FFFFFF;
+
+--primary:#2F2F2F;
+
+--secondary:#757575;
+
+--border:#E6E6E6;
+
+--hover:#EFEFEF;
+
+--shadow:0 10px 25px rgba(0,0,0,.06);
+
+--radius:22px;
+
+--transition:.3s ease;
+
+}

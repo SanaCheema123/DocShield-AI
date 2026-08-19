@@ -1,0 +1,27 @@
+.card{
+
+background:white;
+
+padding:25px;
+
+border-radius:22px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+ul{
+
+margin-top:20px;
+
+padding-left:18px;
+
+}
+
+li{
+
+margin-bottom:14px;
+
+color:#555;
+
+}

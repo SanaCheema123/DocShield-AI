@@ -1,0 +1,53 @@
+.card{
+    margin-top:30px;
+    background:white;
+    border-radius:24px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.header button{
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:12px;
+    background:#F5F5F5;
+    cursor:pointer;
+}
+
+.previewContainer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#F8F8F8;
+    border-radius:18px;
+    padding:20px;
+    min-height:320px;
+}
+
+.image{
+    max-width:100%;
+    max-height:500px;
+    border-radius:12px;
+}
+
+.pdf{
+    font-size:26px;
+    color:#777;
+}
+
+.info{
+    margin-top:20px;
+}
+
+.info p{
+    margin:8px 0;
+    color:#555;
+}

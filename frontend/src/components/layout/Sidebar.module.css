@@ -1,0 +1,126 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #ffffff;
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 30px 20px;
+
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+
+  z-index: 999;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 45px;
+}
+
+.logoIcon {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 16px;
+
+  background: #2f2f2f;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logoIcon svg {
+  font-size: 28px;
+}
+
+.logoSection h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2f2f2f;
+}
+
+.logoSection p {
+  font-size: 12px;
+  color: #8e8e8e;
+  margin-top: 2px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  text-decoration: none;
+
+  padding: 15px 18px;
+
+  border-radius: 16px;
+
+  color: #3c3c3c;
+
+  font-weight: 500;
+
+  transition: all 0.3s ease;
+}
+
+.menuItem svg {
+  font-size: 24px;
+}
+
+.menuItem:hover {
+  background: #f3f3f3;
+  transform: translateX(4px);
+}
+
+.active {
+  background: #2f2f2f;
+  color: white;
+}
+
+.bottomSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.helpButton {
+  border: none;
+
+  background: #f5f5f5;
+
+  border-radius: 18px;
+
+  padding: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #2f2f2f;
+
+  transition: all 0.3s ease;
+}
+
+.helpButton:hover {
+  background: #ececec;
+}

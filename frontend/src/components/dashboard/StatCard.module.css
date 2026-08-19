@@ -1,0 +1,61 @@
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:22px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.dark{
+
+    background:#2F2F2F;
+
+    color:white;
+
+}
+
+.card p{
+
+    color:#8E8E8E;
+
+    font-size:14px;
+
+}
+
+.dark p{
+
+    color:#D8D8D8;
+
+}
+
+.card h2{
+
+    font-size:30px;
+
+}
+
+.card span{
+
+    font-size:13px;
+
+    color:#8E8E8E;
+
+}
+
+.dark span{
+
+    color:#E5E5E5;
+
+}

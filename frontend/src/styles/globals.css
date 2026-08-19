@@ -1,0 +1,43 @@
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+}
+
+body{
+
+background:var(--background);
+
+font-family:Poppins,sans-serif;
+
+color:var(--primary);
+
+}
+
+button{
+
+font-family:inherit;
+
+}
+
+input,
+select,
+textarea{
+
+font-family:inherit;
+
+}
+/* ---------- Global Card Styling ---------- */
+
+.card{
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(0,0,0,.08);
+}
